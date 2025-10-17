@@ -13,6 +13,7 @@ import {
   ShoppingBag,
   Database,
   Cloud,
+  Github,
   Linkedin,
   Twitter,
   Instagram,
@@ -174,13 +175,9 @@ export default function HomePage() {
       <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-white/90 border-b border-gray-200 shadow-sm">
         <div className="w-full px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between max-w-7xl mx-auto">
           <Link href="/" className="flex items-center gap-2">
-            <Image
-              src="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ravedev-purple-blue-logo"
-              alt="Ravedev Logo"
-              width={40}
-              height={40}
-              className="h-10 w-auto"
-            />
+            <span className="font-bold text-xl sm:text-2xl text-black">
+              DEV<span className="text-blue-600">TOSIN</span>
+            </span>
           </Link>
           <nav className="hidden md:flex items-center gap-6 lg:gap-8">
             <Link href="/" className="text-sm font-medium text-blue-600">
@@ -214,7 +211,7 @@ export default function HomePage() {
           <div className="flex items-center gap-2">
             <Link href="/contact">
               <Button className="hidden md:flex bg-black text-white hover:bg-blue-600">
-                <Mail className="mr-2 h-4 w-4" /> Get Started
+                <Mail className="mr-2 h-4 w-4" /> Hire Me
               </Button>
             </Link>
             <button
@@ -296,25 +293,28 @@ export default function HomePage() {
               </Link>
               <div className="flex gap-4 pt-2">
                 <Link
-                  href="https://twitter.com/theravedev"
+                  href="https://github.com/iamdevtosin"
                   target="_blank"
                   className="text-gray-600 hover:text-blue-600"
                 >
-                  <Twitter className="h-5 w-5" />
+                  <Github className="h-5 w-5" />
                 </Link>
                 <Link
-                  href="https://instagram.com/theravedev"
-                  target="_blank"
-                  className="text-gray-600 hover:text-blue-600"
-                >
-                  <Instagram className="h-5 w-5" />
-                </Link>
-                <Link
-                  href="https://linkedin.com/company/ravedev"
+                  href="https://linkedin.com/in/devtosin"
                   target="_blank"
                   className="text-gray-600 hover:text-blue-600"
                 >
                   <Linkedin className="h-5 w-5" />
+                </Link>
+                <Link href="https://twitter.com/devtosin" target="_blank" className="text-gray-600 hover:text-blue-600">
+                  <Twitter className="h-5 w-5" />
+                </Link>
+                <Link
+                  href="https://instagram.com/dev_tosin"
+                  target="_blank"
+                  className="text-gray-600 hover:text-blue-600"
+                >
+                  <Instagram className="h-5 w-5" />
                 </Link>
               </div>
             </div>
@@ -329,22 +329,22 @@ export default function HomePage() {
             <div className="space-y-6 sm:space-y-8">
               <div className="space-y-4">
                 <Badge className="bg-gray-100 text-black hover:bg-blue-100 px-3 sm:px-4 py-1 text-xs sm:text-sm">
-                  Digital Agency & Web Solutions
+                  Oluwatosin Aladetoyinbo
                 </Badge>
                 <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-black">
-                  Welcome to <span className="text-blue-600">Ravedev</span>
+                  Hi, I'm <span className="text-blue-600">Tosin</span>
                   <br />
-                  Your Digital Partner
+                  Full-Stack Developer
                 </h1>
                 <p className="text-base sm:text-lg text-gray-600 max-w-lg">
-                  WordPress Development • Software Engineering • SEO Optimization • Shopify Solutions • Website
-                  Management • Cloud Engineering
+                  WordPress Developer • Software Engineer • SEO Specialist • Shopify Expert • Website Manager • Cloud
+                  Engineer
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/projects" className="w-full sm:w-auto">
                   <Button className="w-full sm:w-auto bg-black text-white hover:bg-blue-600 px-6 sm:px-8 py-2 sm:py-3 text-base sm:text-lg">
-                    View Our Work
+                    View Projects
                     <ChevronRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5" />
                   </Button>
                 </Link>
@@ -353,34 +353,44 @@ export default function HomePage() {
                     variant="outline"
                     className="w-full sm:w-auto border-black text-black hover:bg-blue-600 hover:text-white hover:border-blue-600 px-6 sm:px-8 py-2 sm:py-3 text-base sm:text-lg bg-transparent"
                   >
-                    Start a Project
+                    Contact Me
                     <Mail className="ml-2 h-4 w-4 sm:h-5 sm:w-5" />
                   </Button>
                 </Link>
               </div>
               <div className="flex items-center gap-4 sm:gap-6">
                 <Link
-                  href="https://twitter.com/theravedev"
+                  href="https://github.com/iamdevtosin"
+                  target="_blank"
+                  className="text-gray-600 hover:text-blue-600 transition-colors"
+                >
+                  <Github className="h-5 w-5 sm:h-6 sm:w-6" />
+                </Link>
+                <Link
+                  href="https://linkedin.com/in/devtosin"
+                  target="_blank"
+                  className="text-gray-600 hover:text-blue-600 transition-colors"
+                >
+                  <Linkedin className="h-5 w-5 sm:h-6 sm:w-6" />
+                </Link>
+                <Link
+                  href="https://twitter.com/devtosin"
                   target="_blank"
                   className="text-gray-600 hover:text-blue-600 transition-colors"
                 >
                   <Twitter className="h-5 w-5 sm:h-6 sm:w-6" />
                 </Link>
                 <Link
-                  href="https://instagram.com/theravedev"
+                  href="https://instagram.com/dev_tosin"
                   target="_blank"
                   className="text-gray-600 hover:text-blue-600 transition-colors"
                 >
                   <Instagram className="h-5 w-5 sm:h-6 sm:w-6" />
                 </Link>
                 <Link
-                  href="https://linkedin.com/company/ravedev"
-                  target="_blank"
+                  href="mailto:officialdevtosin@gmail.com"
                   className="text-gray-600 hover:text-blue-600 transition-colors"
                 >
-                  <Linkedin className="h-5 w-5 sm:h-6 sm:w-6" />
-                </Link>
-                <Link href="mailto:hello@ravedev.com" className="text-gray-600 hover:text-blue-600 transition-colors">
                   <Mail className="h-5 w-5 sm:h-6 sm:w-6" />
                 </Link>
               </div>
@@ -399,11 +409,11 @@ export default function HomePage() {
             <div className="md:w-1/2 relative">
               <div className="relative rounded-lg overflow-hidden border border-gray-200 shadow-lg">
                 <Image
-                  src="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ravedev-blue-logo"
-                  alt="Ravedev"
+                  src="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/dev-tosin.webp"
+                  alt="Dev Tosin"
                   width={600}
                   height={600}
-                  className="w-full h-auto object-cover bg-gradient-to-br from-blue-50 to-blue-100 p-12"
+                  className="w-full h-auto object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               </div>
@@ -418,17 +428,18 @@ export default function HomePage() {
             </div>
             <div className="md:w-1/2 space-y-4 sm:space-y-6">
               <div>
-                <h2 className="text-2xl sm:text-3xl font-bold mb-2 text-black">About Ravedev</h2>
+                <h2 className="text-2xl sm:text-3xl font-bold mb-2 text-black">About Me</h2>
                 <div className="h-1 w-16 sm:w-20 bg-blue-600 rounded-full mb-4 sm:mb-6" />
               </div>
               <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
-                Ravedev is a leading digital agency specializing in comprehensive web development and digital solutions.
-                We partner with businesses to create exceptional digital experiences that drive growth and engagement.
+                I'm Oluwatosin Aladetoyinbo, a versatile web developer and digital specialist based in Nigeria. With
+                expertise spanning WordPress, Shopify, SEO, software development, and cloud engineering with Microsoft
+                Azure, I create digital solutions that help businesses thrive online.
               </p>
               <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
-                Our expertise spans WordPress development, custom software engineering, SEO optimization, Shopify
-                e-commerce solutions, website management, and Microsoft Azure cloud engineering. We combine technical
-                excellence with creative problem-solving to deliver solutions that exceed expectations.
+                My approach combines technical expertise with creative problem-solving to deliver websites and
+                applications that not only look great but also perform exceptionally well. I also build custom WordPress
+                plugins to extend functionality and create tailored solutions for specific business needs.
               </p>
               <div className="grid grid-cols-2 gap-3 sm:gap-4 pt-4">
                 <div>
@@ -459,7 +470,7 @@ export default function HomePage() {
           <div className="text-center mb-8 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-black">Featured Projects</h2>
             <p className="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base">
-              A selection of our recent work across various industries and technologies.
+              A selection of my recent work across various industries and technologies.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
@@ -489,9 +500,9 @@ export default function HomePage() {
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="w-full max-w-7xl mx-auto">
           <div className="text-center mb-8 sm:mb-12">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-black">Our Services</h2>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-black">My Services</h2>
             <p className="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base">
-              We offer a comprehensive range of digital services to help businesses establish and enhance their online
+              I offer a comprehensive range of digital services to help businesses establish and enhance their online
               presence.
             </p>
           </div>
@@ -511,176 +522,6 @@ export default function HomePage() {
               <Button className="bg-black text-white hover:bg-blue-600 px-6 sm:px-8 py-2 sm:py-3">
                 Explore Services
                 <ChevronRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5" />
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing Section */}
-      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
-        <div className="w-full max-w-7xl mx-auto">
-          <div className="text-center mb-8 sm:mb-12">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-black">Web Care Packages</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base">
-              Comprehensive website maintenance and support packages to keep your digital presence running smoothly.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            {/* Standard Plan */}
-            <Card className="bg-white border border-gray-200 hover:border-blue-300 hover:shadow-lg transition-all duration-300">
-              <CardContent className="p-6 sm:p-8">
-                <div className="mb-6">
-                  <h3 className="text-xl sm:text-2xl font-bold mb-2 text-black">Standard Plan</h3>
-                  <div className="h-1 w-12 bg-blue-600 rounded-full" />
-                </div>
-                <div className="mb-6">
-                  <span className="text-3xl sm:text-4xl font-bold text-black">₦500,000</span>
-                  <span className="text-gray-600 text-sm sm:text-base">/year</span>
-                </div>
-                <ul className="space-y-3 mb-8">
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Domain & hosting renewal</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Monthly website maintenance</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Minor text & image edits (5/month)</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Uptime monitoring</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">WhatsApp support</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">48-hour response time</span>
-                  </li>
-                </ul>
-                <Link
-                  href={`https://wa.me/+2348168522189?text=${encodeURIComponent("I am contacting you from your website, I am interested in the Standard Plan package, how long will it take to design this website?")}`}
-                >
-                  <Button className="w-full bg-black text-white hover:bg-blue-600">Get Started</Button>
-                </Link>
-              </CardContent>
-            </Card>
-
-            {/* Pro Plan */}
-            <Card className="bg-white border-2 border-blue-600 hover:shadow-lg transition-all duration-300 transform md:scale-105">
-              <div className="bg-blue-600 text-white text-center text-sm font-bold py-2">MOST POPULAR</div>
-              <CardContent className="p-6 sm:p-8">
-                <div className="mb-6">
-                  <h3 className="text-xl sm:text-2xl font-bold mb-2 text-black">Pro Plan</h3>
-                  <div className="h-1 w-12 bg-blue-600 rounded-full" />
-                </div>
-                <div className="mb-6">
-                  <span className="text-3xl sm:text-4xl font-bold text-black">₦800,000</span>
-                  <span className="text-gray-600 text-sm sm:text-base">/year</span>
-                </div>
-                <ul className="space-y-3 mb-8">
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Everything in Standard Plan</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">3 major feature integrations yearly</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">6 priority content updates monthly</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">SEO monitoring & basic reports</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Priority WhatsApp support</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Google Meet video calls (2/month)</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Instant response time</span>
-                  </li>
-                </ul>
-                <Link
-                  href={`https://wa.me/+2348168522189?text=${encodeURIComponent("I am contacting you from your website, I am interested in the Pro Plan package, how long will it take to design this website?")}`}
-                >
-                  <Button className="w-full bg-blue-600 text-white hover:bg-blue-700">Get Started</Button>
-                </Link>
-              </CardContent>
-            </Card>
-
-            {/* Premium Plan */}
-            <Card className="bg-white border border-gray-200 hover:border-blue-300 hover:shadow-lg transition-all duration-300">
-              <CardContent className="p-6 sm:p-8">
-                <div className="mb-6">
-                  <h3 className="text-xl sm:text-2xl font-bold mb-2 text-black">Premium Plan</h3>
-                  <div className="h-1 w-12 bg-blue-600 rounded-full" />
-                </div>
-                <div className="mb-6">
-                  <span className="text-3xl sm:text-4xl font-bold text-black">₦1,300,000</span>
-                  <span className="text-gray-600 text-sm sm:text-base">/year</span>
-                </div>
-                <ul className="space-y-3 mb-8">
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Everything in Pro Plan</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Unlimited content updates</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Advanced SEO optimization</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Monthly performance reports</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">Dedicated account manager</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <ChevronRight className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
-                    <span className="text-gray-700 text-sm sm:text-base">24/7 priority support</span>
-                  </li>
-                </ul>
-                <Link
-                  href={`https://wa.me/+2348168522189?text=${encodeURIComponent("I am contacting you from your website, I am interested in the Premium Plan package, how long will it take to design this website?")}`}
-                >
-                  <Button className="w-full bg-black text-white hover:bg-blue-600">Get Started</Button>
-                </Link>
-              </CardContent>
-            </Card>
-          </div>
-
-          <div className="mt-12 sm:mt-16 text-center">
-            <p className="text-gray-600 mb-4 text-sm sm:text-base">
-              Need a custom plan? Contact us for a tailored solution.
-            </p>
-            <Link
-              href={`https://wa.me/+2348168522189?text=${encodeURIComponent("I am contacting you from your website, I am interested in a Custom Plan package, how long will it take to design this website?")}`}
-            >
-              <Button
-                variant="outline"
-                className="border-black text-black hover:bg-blue-600 hover:text-white hover:border-blue-600 bg-transparent"
-              >
-                Contact for Custom Plan
               </Button>
             </Link>
           </div>
@@ -793,11 +634,9 @@ export default function HomePage() {
       {/* Contact CTA */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="w-full max-w-4xl mx-auto text-center">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-black">
-            Ready to Transform Your Digital Presence?
-          </h2>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 text-black">Ready to Start Your Project?</h2>
           <p className="text-gray-600 mb-6 sm:mb-8 max-w-2xl mx-auto text-sm sm:text-base">
-            Let's discuss how Ravedev can help bring your ideas to life with cutting-edge web development solutions.
+            Let's discuss how I can help bring your ideas to life with cutting-edge web development solutions.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact" className="w-full sm:w-auto">
@@ -824,31 +663,32 @@ export default function HomePage() {
         <div className="w-full max-w-7xl mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
             <div className="space-y-4">
-              <h3 className="text-lg sm:text-xl font-bold">RAVEDEV</h3>
-              <p className="text-gray-400 text-sm">
-                Digital agency crafting exceptional digital experiences for businesses.
-              </p>
+              <h3 className="text-lg sm:text-xl font-bold">DEVTOSIN</h3>
+              <p className="text-gray-400 text-sm">Full-Stack Developer crafting exceptional digital experiences.</p>
               <div className="flex gap-4">
                 <Link
-                  href="https://twitter.com/theravedev"
+                  href="https://github.com/iamdevtosin"
                   target="_blank"
                   className="text-gray-400 hover:text-blue-400"
                 >
-                  <Twitter className="h-4 w-4 sm:h-5 sm:w-5" />
+                  <Github className="h-4 w-4 sm:h-5 sm:w-5" />
                 </Link>
                 <Link
-                  href="https://instagram.com/theravedev"
-                  target="_blank"
-                  className="text-gray-400 hover:text-blue-400"
-                >
-                  <Instagram className="h-4 w-4 sm:h-5 sm:w-5" />
-                </Link>
-                <Link
-                  href="https://linkedin.com/company/ravedev"
+                  href="https://linkedin.com/in/devtosin"
                   target="_blank"
                   className="text-gray-400 hover:text-blue-400"
                 >
                   <Linkedin className="h-4 w-4 sm:h-5 sm:w-5" />
+                </Link>
+                <Link href="https://twitter.com/devtosin" target="_blank" className="text-gray-400 hover:text-blue-400">
+                  <Twitter className="h-4 w-4 sm:h-5 sm:w-5" />
+                </Link>
+                <Link
+                  href="https://instagram.com/dev_tosin"
+                  target="_blank"
+                  className="text-gray-400 hover:text-blue-400"
+                >
+                  <Instagram className="h-4 w-4 sm:h-5 sm:w-5" />
                 </Link>
               </div>
             </div>
@@ -883,7 +723,7 @@ export default function HomePage() {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-gray-400 text-sm">
                   <Mail className="h-3 w-3 sm:h-4 sm:w-4 flex-shrink-0" />
-                  <span className="break-all">teamravedev@gmail.com</span>
+                  <span className="break-all">officialdevtosin@gmail.com</span>
                 </div>
                 <div className="flex items-center gap-2 text-gray-400 text-sm">
                   <Phone className="h-3 w-3 sm:h-4 sm:w-4 flex-shrink-0" />
@@ -897,7 +737,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-6 sm:mt-8 pt-6 sm:pt-8 text-center text-gray-400 text-xs sm:text-sm">
-            <p>&copy; {new Date().getFullYear()} Ravedev. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} Dev Tosin. All rights reserved.</p>
           </div>
         </div>
       </footer>

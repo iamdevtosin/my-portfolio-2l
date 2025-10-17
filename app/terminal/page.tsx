@@ -4,8 +4,7 @@ import type React from "react"
 
 import { useState, useEffect, useRef } from "react"
 import Link from "next/link"
-import Image from "next/image"
-import { Menu, X } from "lucide-react"
+import { Menu, X, TerminalIcon } from "lucide-react"
 import ScrollToTop from "@/components/scroll-to-top"
 
 export default function TerminalPage() {
@@ -27,10 +26,11 @@ export default function TerminalPage() {
   }, [])
 
   useEffect(() => {
+    // Add welcome message
     setHistory([
       {
         command: "",
-        output: `Welcome to Ravedev Terminal Interface
+        output: `Welcome to Dev Tosin's Terminal Interface
 Type 'help' to see available commands.
         
 ████████▄     ▄████████  ▄█    █▄       ▄████████  ▄██████▄     ▄████████  ▄█  ███▄▄▄▄   
@@ -42,7 +42,7 @@ Type 'help' to see available commands.
 ███   ▄███   ███    ███ ███    ███     ███    ███ ███    ███    ▄█    ███ ███   ███    
 ████████▀    ██████████  ▀██████▀      ███    █▀   ▀██████▀   ▄████████▀   ▀█   █▀     
 
-Digital Agency | Web Development | Cloud Solutions`,
+Full-Stack Developer | WordPress Expert | Cloud Engineer`,
         timestamp: new Date().toLocaleTimeString(),
       },
     ])
@@ -57,12 +57,13 @@ Digital Agency | Web Development | Cloud Solutions`,
   const commands = {
     help: () => `Available commands:
   help          - Show this help message
-  about         - Learn about Ravedev
+  about         - Learn about Dev Tosin
   skills        - View technical skills
   projects      - List recent projects
   contact       - Get contact information
   services      - View available services
   experience    - Show work experience
+  education     - View educational background
   clear         - Clear terminal
   whoami        - Display current user
   date          - Show current date and time
@@ -72,11 +73,10 @@ Digital Agency | Web Development | Cloud Solutions`,
   echo [text]   - Display text
   history       - Show command history`,
 
-    about: () => `Ravedev - Digital Agency & Solutions Provider
+    about: () => `Dev Tosin - Full-Stack Developer & Digital Solutions Expert
 
-We are Ravedev, a forward-thinking digital agency specializing in comprehensive
-web development and digital solutions. With a team of experienced professionals,
-we deliver exceptional results across:
+I'm Oluwatosin Aladetoyinbo, a versatile web developer and digital specialist 
+based in Nigeria. With 9+ years of experience, I specialize in:
 
 • WordPress Development & Custom Plugins
 • Software Engineering (React, Next.js, Laravel)
@@ -85,7 +85,7 @@ we deliver exceptional results across:
 • Cloud Engineering with Microsoft Azure
 • Website Management & Maintenance
 
-We've successfully delivered 100+ projects for 67+ clients worldwide,
+I've successfully delivered 100+ projects for 67+ clients worldwide,
 maintaining a 100% client satisfaction rate.`,
 
     skills: () => `Technical Skills:
@@ -154,13 +154,12 @@ Type 'cat projects.json' for detailed project information.`,
 
     contact: () => `Contact Information:
 
-📧 Email: hello@ravedev.com
+📧 Email: officialdevtosin@gmail.com
 📱 Phone: +234 901 157 0271
 🌍 Location: Lagos, Nigeria
-💼 LinkedIn: linkedin.com/in/ravedev
-🐙 GitHub: github.com/ravedev
-🌐 Website: ravedev.com
-🐦 Twitter: @theravedev
+💼 LinkedIn: linkedin.com/in/devtosin
+🐙 GitHub: github.com/devtosin
+🌐 Website: devtosin.com
 
 Available for:
 • Freelance Projects
@@ -230,29 +229,51 @@ Response Time: Usually within 24 hours`,
 └── Built document validation system
 └── Implemented search and filter functionality
 
-2016 - Present | Ravedev
+2016 - Present | Freelance Developer
 └── 100+ projects completed
 └── 67+ satisfied clients
 └── Specializing in WordPress & custom development`,
+
+    education: () => `Educational Background:
+
+🎓 BSc Geography and Planning Science (2014-2018)
+   └── Ekiti State University
+   └── Analytical thinking and problem-solving foundation
+
+🏫 Secondary Education
+   └── Christ School Secondary Ado Ekiti
+   └── Strong foundation in sciences and mathematics
+
+📚 Professional Development:
+   ├── Cloud Computing - Utiva
+   ├── Software Engineering - ALT School Africa
+   ├── Various online certifications
+   └── Continuous learning in emerging technologies
+
+🏆 Certifications:
+   ├── Microsoft Azure Fundamentals
+   ├── WordPress Development
+   ├── SEO Optimization
+   └── Digital Marketing`,
 
     clear: () => {
       setHistory([])
       return ""
     },
 
-    whoami: () => "ravedev",
+    whoami: () => "devtosin",
 
     date: () => new Date().toString(),
 
-    pwd: () => `/home/ravedev${currentPath === "~" ? "" : currentPath}`,
+    pwd: () => `/home/devtosin${currentPath === "~" ? "" : currentPath}`,
 
     ls: () => `total 8
-drwxr-xr-x  2 ravedev ravedev 4096 Jan 21 2025 projects/
-drwxr-xr-x  2 ravedev ravedev 4096 Jan 21 2025 skills/
--rw-r--r--  1 ravedev ravedev 1024 Jan 21 2025 about.txt
--rw-r--r--  1 ravedev ravedev 2048 Jan 21 2025 projects.json
--rw-r--r--  1 ravedev ravedev  512 Jan 21 2025 contact.txt
--rw-r--r--  1 ravedev ravedev 1536 Jan 21 2025 resume.pdf`,
+drwxr-xr-x  2 devtosin devtosin 4096 Jan 21 2025 projects/
+drwxr-xr-x  2 devtosin devtosin 4096 Jan 21 2025 skills/
+-rw-r--r--  1 devtosin devtosin 1024 Jan 21 2025 about.txt
+-rw-r--r--  1 devtosin devtosin 2048 Jan 21 2025 projects.json
+-rw-r--r--  1 devtosin devtosin  512 Jan 21 2025 contact.txt
+-rw-r--r--  1 devtosin devtosin 1536 Jan 21 2025 resume.pdf`,
 
     history: () => {
       const commandHistory = history
@@ -337,6 +358,7 @@ drwxr-xr-x  2 ravedev ravedev 4096 Jan 21 2025 skills/
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === "ArrowUp" || e.key === "ArrowDown") {
       e.preventDefault()
+      // Could implement command history navigation here
     }
   }
 
@@ -346,14 +368,8 @@ drwxr-xr-x  2 ravedev ravedev 4096 Jan 21 2025 skills/
       <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-black/90 border-b border-gray-800">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
-            <Image
-              src="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ravedev-purple-blue-logo"
-              alt="Ravedev"
-              width={32}
-              height={32}
-              className="h-8 w-auto"
-            />
-            <span className="font-bold text-xl text-green-400">RAVEDEV TERMINAL</span>
+            <TerminalIcon className="h-6 w-6 text-green-400" />
+            <span className="font-bold text-xl text-green-400">DEV TOSIN TERMINAL</span>
           </Link>
           <nav className="hidden md:flex items-center gap-8">
             <Link href="/" className="text-sm font-medium text-gray-300 hover:text-green-400 transition-colors">
@@ -447,7 +463,7 @@ drwxr-xr-x  2 ravedev ravedev 4096 Jan 21 2025 skills/
               <div className="w-3 h-3 bg-yellow-500 rounded-full"></div>
               <div className="w-3 h-3 bg-green-500 rounded-full"></div>
             </div>
-            <span className="text-gray-300 text-sm ml-4">ravedev@terminal:~</span>
+            <span className="text-gray-300 text-sm ml-4">devtosin@terminal:~</span>
           </div>
 
           {/* Terminal Content */}
@@ -456,7 +472,7 @@ drwxr-xr-x  2 ravedev ravedev 4096 Jan 21 2025 skills/
               <div key={index}>
                 {item.command && (
                   <div className="flex items-center gap-2">
-                    <span className="text-green-400">ravedev@terminal:{currentPath}$</span>
+                    <span className="text-green-400">devtosin@terminal:{currentPath}$</span>
                     <span className="text-white">{item.command}</span>
                   </div>
                 )}
@@ -470,7 +486,7 @@ drwxr-xr-x  2 ravedev ravedev 4096 Jan 21 2025 skills/
           {/* Terminal Input */}
           <div className="border-t border-gray-700 p-4">
             <form onSubmit={handleSubmit} className="flex items-center gap-2">
-              <span className="text-green-400 shrink-0">ravedev@terminal:{currentPath}$</span>
+              <span className="text-green-400 shrink-0">devtosin@terminal:{currentPath}$</span>
               <input
                 ref={inputRef}
                 type="text"
