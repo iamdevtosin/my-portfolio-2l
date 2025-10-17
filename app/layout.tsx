@@ -7,9 +7,9 @@ import { ThemeProvider } from "@/components/theme-provider"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Dev Tosin | WordPress & Software Developer",
+  title: "Ravedev | Digital Agency & Web Solutions",
   description:
-    "Oluwatosin Aladetoyinbo (Dev Tosin) - WordPress Developer, Software Engineer, SEO Specialist, and Shopify Expert",
+    "Ravedev - A leading digital agency providing WordPress development, software engineering, SEO optimization, Shopify solutions, and cloud engineering services.",
   generator: "v0.dev",
 }
 
@@ -20,6 +20,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <link rel="icon" href="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ravedev-favicon" />
+      </head>
       <body className={`${inter.className} bg-black text-white`}>
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange>
           {children}

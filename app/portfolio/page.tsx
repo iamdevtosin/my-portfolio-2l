@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
-import { ArrowLeft, Menu, X, Search } from "lucide-react"
+import { Menu, X, Search } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import ProjectCard from "@/components/project-card"
 import ScrollReveal from "@/components/scroll-reveal"
@@ -35,7 +35,8 @@ export default function PortfolioPage() {
     {
       title: "ASO Nigeria",
       description: "Fashion e-commerce platform featuring vibrant African designs and contemporary styles.",
-      image: "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/asonigeria.com21-SsxlnDbJBZHq5Plllq8Jg8jJFidvwv.png",
+      image:
+        "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/asonigeria.com21-SsxlnDbJBZHq5Plllq8Jg8jJFidvwv.png",
       tags: ["WordPress", "E-commerce", "Custom Design"],
       link: "https://asonigeria.com",
       category: "ecommerce",
@@ -59,7 +60,8 @@ export default function PortfolioPage() {
     {
       title: "Freak Vault",
       description: "Fashion e-commerce platform featuring timeless elegance in contemporary clothing designs.",
-      image: "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/freakvault.com21-MMHwPEhXb3G7ihHwA3uoVA0dxxYyag.png",
+      image:
+        "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/freakvault.com21-MMHwPEhXb3G7ihHwA3uoVA0dxxYyag.png",
       tags: ["Shopify", "E-commerce", "Custom Theme"],
       link: "https://freakvault.com",
       category: "ecommerce",
@@ -67,7 +69,8 @@ export default function PortfolioPage() {
     {
       title: "Lanre Da Silva Ajayi",
       description: "Fashion designer website showcasing elegant collections and timeless glamour.",
-      image: "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/lanredasilva.com.ng21-ubYOw8wNZD2VPBdwt570sWuTbT7r5E.png",
+      image:
+        "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/lanredasilva.com.ng21-ubYOw8wNZD2VPBdwt570sWuTbT7r5E.png",
       tags: ["WordPress", "Fashion", "Portfolio"],
       link: "https://lanredasilva.com.ng",
       category: "wordpress",
@@ -91,7 +94,8 @@ export default function PortfolioPage() {
     {
       title: "Nuance Nook",
       description: "Interior design studio showcasing elegant home transformations and design services.",
-      image: "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/nuancenook.ng21-guuRlfTAwetvOE3RY6y0aSAqXAcxmT.png",
+      image:
+        "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/nuancenook.ng21-guuRlfTAwetvOE3RY6y0aSAqXAcxmT.png",
       tags: ["WordPress", "Interior Design", "Portfolio"],
       link: "https://nuancenook.ng",
       category: "wordpress",
@@ -115,7 +119,8 @@ export default function PortfolioPage() {
     {
       title: "Dipaking Homes",
       description: "Real estate development company featuring property listings and investment opportunities.",
-      image: "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/dipakinghomes21-SETsKl5EVGH8RR8liTIyy6DuhXuh0U.png",
+      image:
+        "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/dipakinghomes21-SETsKl5EVGH8RR8liTIyy6DuhXuh0U.png",
       tags: ["WordPress", "Real Estate", "Property Listings"],
       link: "https://dipakinghomes.com",
       category: "wordpress",
@@ -139,7 +144,8 @@ export default function PortfolioPage() {
     {
       title: "Ceora Jewelry",
       description: "Fine jewelry e-commerce store with elegant designs and luxury branding.",
-      image: "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ceorafinejewelry.com11-NqAEMQoZjFBcoXnFGSPTG0lISaNJhC.png",
+      image:
+        "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ceorafinejewelry.com11-NqAEMQoZjFBcoXnFGSPTG0lISaNJhC.png",
       tags: ["Shopify", "Jewelry", "E-commerce"],
       link: "https://ceorafinejewelry.com",
       category: "ecommerce",
@@ -147,7 +153,8 @@ export default function PortfolioPage() {
     {
       title: "Cetrix",
       description: "Fintech platform Landing Page, for bill payments, airtime, data, and subscription management.",
-      image: "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/cetrix.org%20landingpage%20fintech11-rdmWEm0qSmFvNHyw0res2kantKOdo3.png",
+      image:
+        "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/cetrix.org%20landingpage%20fintech11-rdmWEm0qSmFvNHyw0res2kantKOdo3.png",
       tags: ["React", "Fintech", "UI/UX Design"],
       link: "https://cetrix.org",
       category: "react",
@@ -163,7 +170,8 @@ export default function PortfolioPage() {
     {
       title: "Fabrique By Fabz",
       description: "Fashion brand offering custom-made and ready-to-wear elegant designs with unique style.",
-      image: "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/fabriquebyfabz.com-nq37MYER2kDnG59FuFXSd0vYPP4beF.png",
+      image:
+        "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/fabriquebyfabz.com-nq37MYER2kDnG59FuFXSd0vYPP4beF.png",
       tags: ["Shopify", "Fashion", "Custom Design"],
       link: "https://fabriquebyfabz.com",
       category: "ecommerce",
@@ -171,7 +179,8 @@ export default function PortfolioPage() {
     {
       title: "Ezikiel Adamu",
       description: "Ezikiel Adamu is a visionary leader, entrepreneur, and changemaker dedicated to inspiring growth.",
-      image: "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/exekieladamu.com-mMNCZDZpd5ltuNshpQHuyrIvtdOuH0.png",
+      image:
+        "https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/exekieladamu.com-mMNCZDZpd5ltuNshpQHuyrIvtdOuH0.png",
       tags: ["Wordpress", "Portfolio", "Custom Design"],
       link: "https://ezekieladamu.com",
       category: "wordpress",
@@ -201,10 +210,11 @@ export default function PortfolioPage() {
       <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-black/50 border-b border-[#0ff]/20">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
-            <ArrowLeft className="h-5 w-5 text-[#0ff]" />
-            <span className="font-bold text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#0ff] to-[#f0f]">
-              DEV<span className="text-white">TOSIN</span>
-            </span>
+            <img
+              src="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ravedev-purple-blue-logo"
+              alt="Ravedev Logo"
+              className="h-8 w-8"
+            />
           </Link>
           <div className="hidden md:flex items-center gap-4">
             <Button
@@ -468,7 +478,7 @@ export default function PortfolioPage() {
             <p className="text-gray-400 text-lg">No projects found matching your criteria.</p>
             <Button
               variant="outline"
-              className="mt-4 border-[#0ff]/50 text-[#0ff] hover:bg-[#0ff]/10"
+              className="mt-4 border-[#0ff]/50 text-[#0ff] hover:bg-[#0ff]/10 bg-transparent"
               onClick={() => {
                 setFilter("all")
                 setSearchTerm("")
