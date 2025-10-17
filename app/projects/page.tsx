@@ -298,9 +298,11 @@ export default function ProjectsPage() {
       <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-white/90 border-b border-gray-200 shadow-sm">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
-            <span className="font-bold text-2xl text-black">
-              DEV<span className="text-blue-600">TOSIN</span>
-            </span>
+            <img
+              src="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ravedev-purple-blue-logo"
+              alt="Ravedev Logo"
+              className="h-8 w-8"
+            />
           </Link>
           <nav className="hidden md:flex items-center gap-8">
             <Link href="/" className="text-sm font-medium hover:text-blue-600 transition-colors">

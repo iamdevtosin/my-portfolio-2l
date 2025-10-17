@@ -130,9 +130,11 @@ export default function BlogPage() {
       <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-black/50 border-b border-[#0ff]/20">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
-            <span className="font-bold text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#0ff] to-[#f0f]">
-              DEV<span className="text-white">TOSIN</span>
-            </span>
+            <img
+              src="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ravedev-purple-blue-logo"
+              alt="Ravedev Logo"
+              className="h-8 w-8"
+            />
           </Link>
           <nav className="hidden md:flex items-center gap-6">
             <Link href="/" className="text-sm hover:text-[#0ff] transition-colors">
@@ -288,7 +290,7 @@ export default function BlogPage() {
             <p className="text-gray-400 text-lg">No articles found matching your search.</p>
             <Button
               variant="outline"
-              className="mt-4 border-[#0ff] text-[#0ff] hover:bg-[#0ff]/10"
+              className="mt-4 border-[#0ff] text-[#0ff] hover:bg-[#0ff]/10 bg-transparent"
               onClick={() => setSearchQuery("")}
             >
               Clear Search
@@ -322,9 +324,11 @@ export default function BlogPage() {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="mb-4 md:mb-0">
               <Link href="/" className="flex items-center gap-2">
-                <span className="font-bold text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#0ff] to-[#f0f]">
-                  DEV<span className="text-white">TOSIN</span>
-                </span>
+                <img
+                  src="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ravedev-purple-blue-logo"
+                  alt="Ravedev Logo"
+                  className="h-8 w-8"
+                />
               </Link>
               <p className="text-gray-400 text-sm mt-2">© {new Date().getFullYear()} Dev Tosin. All rights reserved.</p>
             </div>

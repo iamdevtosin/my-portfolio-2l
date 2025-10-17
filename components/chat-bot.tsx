@@ -35,7 +35,7 @@ export default function ChatBot() {
     setTimeout(() => {
       const botResponse = {
         id: messages.length + 2,
-        text: "Thanks for your message! For immediate assistance, please contact me directly at officialdevtosin@gmail.com or +234 901 157 0271.",
+        text: "Thanks for your message! For immediate assistance, please contact us directly at teamravedev@gmail.com or +234 901 157 0271.",
         isBot: true,
       }
       setMessages((prev) => [...prev, botResponse])

@@ -17,6 +17,11 @@ export default function ResourcesPage() {
       <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-black/50 border-b border-[#0ff]/20">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
+            <img
+              src="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ravedev-purple-blue-logo"
+              alt="Ravedev Logo"
+              className="h-8 w-8"
+            />
             <span className="font-bold text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#0ff] to-[#f0f]">
               DEV<span className="text-white">TOSIN</span>
             </span>
@@ -225,7 +230,7 @@ export default function ResourcesPage() {
 
             <div className="text-center mt-8">
               <Link href="/contact">
-                <Button variant="outline" className="border-[#0ff] text-[#0ff] hover:bg-[#0ff]/10">
+                <Button variant="outline" className="border-[#0ff] text-[#0ff] hover:bg-[#0ff]/10 bg-transparent">
                   Request Custom Resource <ChevronRight className="ml-2 h-4 w-4" />
                 </Button>
               </Link>
@@ -471,7 +476,7 @@ export default function ResourcesPage() {
               </Button>
             </Link>
             <Link href="https://wa.me/2349011570271">
-              <Button variant="outline" className="border-[#0ff] text-[#0ff] hover:bg-[#0ff]/10">
+              <Button variant="outline" className="border-[#0ff] text-[#0ff] hover:bg-[#0ff]/10 bg-transparent">
                 Chat on WhatsApp
               </Button>
             </Link>
@@ -485,6 +490,11 @@ export default function ResourcesPage() {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="mb-4 md:mb-0">
               <Link href="/" className="flex items-center gap-2">
+                <img
+                  src="https://jgqdkgzx48jzkhoi.public.blob.vercel-storage.com/ravedev-purple-blue-logo"
+                  alt="Ravedev Logo"
+                  className="h-8 w-8"
+                />
                 <span className="font-bold text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#0ff] to-[#f0f]">
                   DEV<span className="text-white">TOSIN</span>
                 </span>
